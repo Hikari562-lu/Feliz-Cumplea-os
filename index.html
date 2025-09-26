@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🥳¡Feliz Cumpleaños Rogeliooo!🥳</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    </head>
+<body>
+    <div class="particles" id="particles"></div>
+
+    <div class="phase phase1 active" id="phase1">
+        <div class="background-globos-f1"></div> 
+        <h1 class="welcome-title">🎉 ¡Hoy es un día especial y hay que celebrar! 🎉</h1>
+        <img src="yu.png" alt="Personaje Yu" class="yu-image">
+        <button class="start-button" onclick="goToPhase2()">¡Haz Clic Aquí!</button>
+    </div>
+
+    <div class="phase phase2" id="phase2">
+        <div class="background-stars"></div> 
+        <div class="cake-container">
+            <div class="curved-text" id="curved-text-target">🥳¡Feliz Cumpleaños Rogeliooo!🥳</div>
+            
+            <img src="happy.png" alt="Pastel de Cumpleaños Animado" class="cake-image" id="cakeImage"> 
+        </div>
+        <div class="countdown" id="countdown">Preparando sorpresa... 10</div>
+    </div>
+
+    <div class="phase phase3" id="phase3">
+        <div class="letter-main-content"> 
+            
+            <div class="envelope-container">
+                <div class="click-prompt" id="clickPrompt">¡Presióname😸!</div>
+                
+                <img src="c1.png" alt="Decoración sobre" class="decor-image envelope-decor-top"> 
+
+                <img src="sobre1.png" alt="Sobre Cerrado" class="envelope" id="envelope" onclick="openEnvelope()">
+                
+                <img src="c2.png" alt="Muñequito en sobre" class="muñequito muñequito-sobre">
+                
+                <div class="letter" id="letter">
+                    <div class="letter-content editable" contenteditable="true">
+                        <h2 class="letter-heading">🎉 Un Saludo de Cumpleaños para una persona especial 🎉</h2>
+                        <p><strong>Holi Rogelio,</strong></p>
+                        <p class="message-body">Primero que nada, gracias por haber venido a este mundo y por regalarme tu amistad, tu cariño y tu apoyo. 🌸
+¿Cómo estás? ¿Cómo te la estás pasando? Espero de todo corazón que este día esté siendo increíble para ti, lleno de risas, amor y momentos hermosos junto a las personas que más quieres.
+Solo quería desearte un feliz, feliz cumpleaños. ✨ Eres una persona asombrosa y te mereces todo lo bonito de este mundo. Gracias por haber nacido, gracias por ser tú, por ser tan increíble y maravilloso.</p>
+                        <p class="closing">De verdad deseo que todos tus sueños se hagan realidad y que la vida te siga sonriendo. 🌟</p>
+                        <p class="signature">Con mucho cariño,<br><strong>Lu-chan</strong></p>
+                    </div>
+                </div>
+            </div>
+            
+            <img src="f3.png" alt="Decoración Lateral de la Carta" class="large-letter-decor" id="largeLetterDecor">
+            
+        </div>
+        
+        <button class="surprise-button" id="surpriseBtn" onclick="showFinalSurprise()" style="display: none;">¡Clic Aquí para la Sorpresa Final!</button>
+    </div>
+
+    <div class="final-surprise" id="finalSurprise">
+        <button class="close-surprise" onclick="closeSurprise()">×</button>
+        <div class="surprise-content">
+            <img src="Rogelio1png.png" alt="Sorpresa Final" class="surprise-image">
+            <div class="surprise-text">🎊 ¡SORPRESA! 🎊<br>¡Que tengas el mejor cumpleaños de todos!</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
